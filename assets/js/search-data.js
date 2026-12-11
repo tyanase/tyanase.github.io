@@ -429,8 +429,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-11-25-site/";
-            },},{id: "news-presented-at-the-agu-annual-meeting-2026-san-francisco-us-as-a-invited-speaker",
-          title: 'Presented at the AGU Annual Meeting 2026 (San Francisco, US) as a invited...',
+            },},{id: "news-presented-at-the-agu-annual-meeting-2026-san-francisco-us-as-an-invited-speaker",
+          title: 'Presented at the AGU Annual Meeting 2026 (San Francisco, US) as an invited...',
           description: "",
           section: "News",},{id: "news_ja-マックス-プランク気象研究所での研究滞在を開始しました",
           title: 'マックス・プランク気象研究所での研究滞在を開始しました',
