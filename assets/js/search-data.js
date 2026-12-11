@@ -429,7 +429,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-11-25-site/";
-            },},{id: "news_ja-マックス-プランク気象研究所での研究滞在を開始しました",
+            },},{id: "news-presented-at-the-agu-annual-meeting-2026-san-francisco-us-as-a-invited-speaker",
+          title: 'Presented at the AGU Annual Meeting 2026 (San Francisco, US) as a invited...',
+          description: "",
+          section: "News",},{id: "news_ja-マックス-プランク気象研究所での研究滞在を開始しました",
           title: 'マックス・プランク気象研究所での研究滞在を開始しました',
           description: "",
           section: "News_ja",handler: () => {
@@ -483,7 +486,10 @@ ninja.data = [{
           description: "",
           section: "News_ja",handler: () => {
               window.location.href = "/news_ja/2026-11-25-site/";
-            },},{id: "projects-project-1",
+            },},{id: "news_ja-agu-annual-meeting-2026-san-francisco-us-で研究発表-招待-を行いました",
+          title: 'AGU Annual Meeting 2026 (San Francisco, US)で研究発表（招待）を行いました。',
+          description: "",
+          section: "News_ja",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
