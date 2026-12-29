@@ -110,9 +110,18 @@
             Special case:
             - / -> /ja/
             - /ja/ -> /
+            - /news/xxx/ <-> /news_ja/xxx/ (the news list if there is no translation)
           {%- endcomment -%}
           {%- assign current = page.url -%}
-          {%- if current == "/" -%}
+          {%- if page.collection == "news" -%}
+            {%- assign target_ja = current | replace_first: "/news/", "/news_ja/" -%}
+            {%- assign translation = site.news_ja | where: "url", target_ja | first -%}
+            {%- unless translation -%}{%- assign target_ja = "/ja/news/" -%}{%- endunless -%}
+          {%- elsif page.collection == "news_ja" -%}
+            {%- assign target_en = current | replace_first: "/news_ja/", "/news/" -%}
+            {%- assign translation = site.news | where: "url", target_en | first -%}
+            {%- unless translation -%}{%- assign target_en = "/news/" -%}{%- endunless -%}
+          {%- elsif current == "/" -%}
             {%- assign target_ja = "/ja/" -%}
           {%- elsif current == "/ja/" -%}
             {%- assign target_en = "/" -%}
