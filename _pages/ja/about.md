@@ -53,6 +53,8 @@ selected_papers: false
 
 第一原理に基づき、雲と気候の相互作用の基礎的理解を深めることを目指しています。
 
+{% comment %} Hidden until there is content under /blog/
+
 ***
 
 ## ノート
@@ -61,3 +63,5 @@ selected_papers: false
 将来的な研究テーマへ発展しうる試行的な内容をまとめています。
 
 → [Ideas & Notes](/blog/)
+
+{% endcomment %}

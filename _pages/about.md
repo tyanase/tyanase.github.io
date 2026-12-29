@@ -53,6 +53,8 @@ My work integrates:
 
 The goal is to deepen the fundamental understanding of cloud–climate interactions from first principles.
 
+{% comment %} Hidden until there is content under /blog/
+
 ***
 
 ## Ideas (Informal Notes)
@@ -61,3 +63,5 @@ I occasionally share short, informal research notes and conceptual discussions.
 These posts outline exploratory ideas and theoretical questions that may develop into future projects.
 
 → [Ideas & Notes](/blog/)
+
+{% endcomment %}
