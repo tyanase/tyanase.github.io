@@ -1,0 +1,14 @@
+# News categories, in display order.
+# To label a news item, add its id to the front matter: `categories: [paper]`
+- id: paper
+  en: Papers
+  ja: 論文
+- id: presentation
+  en: Presentations
+  ja: 発表
+- id: career # fellowships, grants, positions, awards
+  en: Career & Awards
+  ja: 経歴・助成・受賞
+- id: other
+  en: Other
+  ja: その他

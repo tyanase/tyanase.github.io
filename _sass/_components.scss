@@ -259,3 +259,53 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// News categories
+
+.news-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.news-categories {
+  white-space: nowrap;
+}
+
+.news .news-category {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
+  color: var(--global-text-color-light);
+  font-size: 0.8rem;
+  white-space: nowrap;
+
+  &:hover,
+  &.active {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}
+
+// Stack the date, category and text on narrow screens
+@media (max-width: 576px) {
+  .news tr:not([hidden]) {
+    display: block;
+    margin-bottom: 0.75rem;
+
+    > th,
+    > td {
+      display: inline-block;
+      width: auto !important;
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    > td:last-child {
+      display: block;
+    }
+  }
+}

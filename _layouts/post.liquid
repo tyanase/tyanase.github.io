@@ -48,6 +48,16 @@ layout: default
         {% for category in page.categories %}
           {% if url_beginning == '/blog/' %}
             <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
+          {% elsif page.collection == 'news' or page.collection == 'news_ja' %}
+            {% assign news_category = site.data.news_categories | where: 'id', category | first %}
+            {% if page.collection == 'news_ja' %}
+              {% assign news_url = '/ja/news/' | relative_url %}
+              {% assign news_category_label = news_category.ja | default: category %}
+            {% else %}
+              {% assign news_url = '/news/' | relative_url %}
+              {% assign news_category_label = news_category.en | default: category %}
+            {% endif %}
+            <a href="{{ news_url }}#{{ category }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ news_category_label | escape -}}</a>
           {% else %}
             <i class="fa-solid fa-tag fa-sm"></i> {{ category }}
           {% endif %}
