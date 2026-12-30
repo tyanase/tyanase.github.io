@@ -23,6 +23,20 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/";
           },
+        },{id: "nav-研究紹介",
+          title: "研究紹介",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ja/research/";
+          },
+        },{id: "nav-research",
+          title: "Research",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
         },{id: "nav-ニュース",
           title: "ニュース",
           description: "",
@@ -108,6 +122,9 @@ ninja.data = [{
             },},{id: "news-presented-at-the-agu-annual-meeting-2026-san-francisco-us-as-an-invited-speaker",
           title: 'Presented at the AGU Annual Meeting 2026 (San Francisco, US) as an invited...',
           description: "",
+          section: "News",},{id: "news-added-a-research-section-with-short-introductions-to-my-first-author-papers-for-general-readers-and-specialists-alike",
+          title: 'Added a Research section with short introductions to my first-author papers, for general...',
+          description: "",
           section: "News",},{id: "news_ja-マックス-プランク気象研究所での研究滞在を開始しました",
           title: 'マックス・プランク気象研究所での研究滞在を開始しました',
           description: "",
@@ -165,7 +182,70 @@ ninja.data = [{
             },},{id: "news_ja-agu-annual-meeting-2026-san-francisco-us-で研究発表-招待-を行いました",
           title: 'AGU Annual Meeting 2026 (San Francisco, US)で研究発表（招待）を行いました。',
           description: "",
-          section: "News_ja",},{
+          section: "News_ja",},{id: "news_ja-主著論文を一般の方にも専門の方にも向けて紹介する研究紹介のページを公開しました",
+          title: '主著論文を一般の方にも専門の方にも向けて紹介する研究紹介のページを公開しました。',
+          description: "",
+          section: "News_ja",},{id: "research-how-clouds-over-a-tropical-ocean-change-through-the-day",
+          title: 'How clouds over a tropical ocean change through the day',
+          description: "Simulations at four resolutions show how fine a grid is needed to capture the daily cycle of tropical clouds and rain, and what drives that cycle.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2018-diurnal-cycle/";
+            },},{id: "research-clouds-need-about-500-km-of-space-to-cluster-on-their-own",
+          title: 'Clouds need about 500 km of space to cluster on their own',
+          description: "Simulations show how much space clouds need before they start to cluster, and a contest between two near-surface winds explains why.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2020-critical-length/";
+            },},{id: "research-given-enough-space-cloud-clusters-form-a-mesh",
+          title: 'Given enough space, cloud clusters form a mesh',
+          description: "Simulations up to about 25,000 km wide show that clustered clouds settle into a mesh with a spacing of 3,000–4,000 km.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2022-mesh-pattern/";
+            },},{id: "research-what-happens-in-the-lowest-air-as-clouds-begin-to-cluster",
+          title: 'What happens in the lowest air as clouds begin to cluster',
+          description: "Comparing clustering and non-clustering cases shows that sinking air entering the layer near the surface acts as the trigger.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2022-low-level-circulation/";
+            },},{id: "research-explaining-cloud-clusters-with-an-equation-for-water-vapor-alone",
+          title: 'Explaining cloud clusters with an equation for water vapor alone',
+          description: "A simple mathematical model with water vapor as its only variable explains when clouds start to cluster and what sets the distance between clusters.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2025-moisture-model/";
+            },},{id: "research-why-the-tropical-rain-belt-can-break-apart",
+          title: 'Why the tropical rain belt can break apart',
+          description: "Simulations show that an east–west rain belt can break up by itself even over an ocean that is uniform from east to west, and which conditions favor this.",
+          section: "Research",handler: () => {
+              window.location.href = "/research/2026-rain-belt/";
+            },},{id: "research_ja-熱帯の海の雲は-一日のうちにどう変わるのか",
+          title: '熱帯の海の雲は、一日のうちにどう変わるのか',
+          description: "熱帯の海の雲と雨の一日の変化を、細かさの違う数値実験で比べ、再現に必要な細かさと変化のしくみを調べました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2018-diurnal-cycle/";
+            },},{id: "research_ja-雲が自然に集まるには-約500-kmの広さが要る",
+          title: '雲が自然に集まるには、約500 kmの広さが要る',
+          description: "雲が集まり始めるために必要な広さを数値実験で調べ、その広さが決まる理由を、地表近くの2つの風の競争として説明しました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2020-critical-length/";
+            },},{id: "research_ja-十分に広い空間では-雲の集まりは網目になる",
+          title: '十分に広い空間では、雲の集まりは網目になる',
+          description: "最大で一辺約25,000 kmの広い空間を計算し、雲の集まりが3,000〜4,000 kmの間隔をもつ網目模様になることを示しました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2022-mesh-pattern/";
+            },},{id: "research_ja-雲が集まり始めるとき-低い空で何が起きているのか",
+          title: '雲が集まり始めるとき、低い空で何が起きているのか',
+          description: "雲が集まる場合とばらばらのままの場合を比べ、上空の下降流が地表近くの層に入り込むことが引き金になると示しました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2022-low-level-circulation/";
+            },},{id: "research_ja-雲の集まりを-水蒸気だけの簡単な数式で説明する",
+          title: '雲の集まりを、水蒸気だけの簡単な数式で説明する',
+          description: "水蒸気の量だけを変数とする簡単な数理モデルで、雲が集まり始める条件と、集まりどうしの間隔が決まるしくみを説明しました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2025-moisture-model/";
+            },},{id: "research_ja-熱帯の雨の帯は-なぜ途切れるのか",
+          title: '熱帯の雨の帯は、なぜ途切れるのか',
+          description: "東西にのびる熱帯の雨の帯が、東西に一様な条件のもとでも自然に途切れることがあると示し、途切れやすい条件を調べました。",
+          section: "Research_ja",handler: () => {
+              window.location.href = "/ja/research/2026-rain-belt/";
+            },},{
         id: 'social-cv',
         title: 'CV',
         section: 'Socials',
