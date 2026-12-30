@@ -1,0 +1,19 @@
+{% if page.lang == 'ja' %}
+  {% assign research_collection = site.research_ja %}
+{% else %}
+  {% assign research_collection = site.research %}
+{% endif %}
+{% assign research_items = research_collection | sort: 'date' | reverse %}
+<ul class="research-list">
+  {% for item in research_items %}
+    <li>
+      <p class="research-meta">
+        {{ item.date | date: '%Y' }} &middot; <em>{{ item.journal }}</em>
+      </p>
+      <h3>
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      </h3>
+      <p>{{ item.description }}</p>
+    </li>
+  {% endfor %}
+</ul>

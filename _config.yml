@@ -169,6 +169,12 @@ collections:
     output: true
   projects:
     output: true
+  research:
+    output: true
+    permalink: /research/:path/
+  research_ja:
+    output: true
+    permalink: /ja/research/:path/
   teachings:
     output: true
 
@@ -261,6 +267,15 @@ defaults:
       path: "_teachings"
     values:
       published: false
+  # Research summaries (English and Japanese)
+  - scope:
+      type: research
+    values:
+      layout: research
+  - scope:
+      type: research_ja
+    values:
+      layout: research
 
 sass:
   style: compressed

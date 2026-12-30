@@ -3,7 +3,7 @@ layout: page
 permalink: /ja/cv/
 title: CV
 nav: true
-nav_order: 3
+nav_order: 4
 lang: ja
 ---
 

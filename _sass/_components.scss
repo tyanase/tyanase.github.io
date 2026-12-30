@@ -309,3 +309,46 @@ ul.task-list input[type="checkbox"] {
     }
   }
 }
+
+// Research summaries
+
+.research-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+
+  .research-meta {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+  }
+}
+
+.research {
+  h2 {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+  }
+
+  figure {
+    margin: 1.5rem 0;
+    text-align: center;
+  }
+
+  // Figures have dark labels, so keep a white background in dark mode
+  figure img {
+    padding: 0.5rem;
+    background-color: #fff;
+  }
+}
